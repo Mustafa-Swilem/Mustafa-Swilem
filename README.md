@@ -1,7 +1,7 @@
-<h1 align="center">Hi 👋, I'm Mustafa</h1>
+<h1 align="center">Hi 👋, I'm Mustafa Swilem</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=22C55E&center=true&vCenter=true&width=600&height=50&lines=Full+Stack+Developer .NET;C%23+Developer;Problem+Solver;Computer+Science+Student" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=22C55E&center=true&vCenter=true&width=600&height=50&lines=.NET+Backend+Developer;C%23+%26+SQL+Developer;Problem+Solver;Computer+Science+Student" alt="Typing SVG" />
 </p>
 
 ---
