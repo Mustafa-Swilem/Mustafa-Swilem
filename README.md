@@ -1,65 +1,97 @@
+ <div align="center">
+
 # Hi 👋, I'm Mustafa Elsayed
 
 **Computer Science Student | .NET Backend Developer**
 
+### <span style="color:#2196F3">C# & .NET Developer</span>
+
+</div>
+
 ---
 
-## 👨‍💻 About Me
+<h2 align="center">👨‍💻 About Me</h2>
 
-- 🎓 Computer Science Student.
-- 💻 Focused on Backend Development using C# and .NET.
-- 🗄️ Interested in Database Design and SQL Server.
-- 🧠 Passionate about Problem Solving and Algorithms.
-- 🏗️ Interested in Object-Oriented Programming and Software Architecture.
-- 🚀 Always learning and building practical projects.
+<div align="center">
 
-## 🛠️ Skills & Technologies
+🎓 Computer Science Student
 
-**Programming Languages**
- 
-C++ · C#
+💻 Focused on Backend Development
 
-**Backend & .NET**
+🚀 Interested in Software Engineering & System Design
 
-.NET · ADO.NET · LINQ · Windows Forms · .NET Web API
+🧠 Strong focus on Problem Solving & Algorithms
 
-**Database**
+🗄️ Interested in Database Design & SQL Server
 
-SQL Server · T-SQL · Database Design
+</div>
 
-**Computer Science**
+---
 
-OOP · Data Structures · Algorithms · Problem Solving
+<h3 align="center">🛠️ Skills & Tools</h3>
 
-**Tools**
+<div align="center">
 
-Visual Studio · SQL Server Management Studio · Git · GitHub
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ADO.NET](https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
-## 🚀 Featured Projects
+![Windows Forms](https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-- **WrenchFlow** – Workshop Management System using .NET, with API, Business Logic, and Data Access layers.
-- **DVLD** – Driving & Vehicle License Department Management System.
-- **Data Structures** – Implementations and practice using C++.
-- **Problem Solving** – Programming challenges and algorithmic exercises.
+![Computer Science](https://img.shields.io/badge/Computer_Science-0078D4?style=for-the-badge)
+![Data Structures](https://img.shields.io/badge/Data_Structures-0288D1?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/Algorithms-FF6F00?style=for-the-badge)
+![Problem Solving](https://img.shields.io/badge/Problem_Solving-198754?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-8A2BE2?style=for-the-badge)
 
-## 📚 Currently Learning
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-- Advanced C# and .NET.
-- Backend Web Development.
-- RESTful APIs.
-- Database Programming with T-SQL.
-- Software Design Principles.
+</div>
 
-## 📊 GitHub Activity
+---
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<div align="center">
+
+**WrenchFlow** – Workshop Management System (.NET Web API)
+
+**DVLD** – Driving & Vehicle License Department System
+
+**Data Structures** – C++ Data Structures Implementations
+
+**Problem Solving** – Algorithms & Programming Challenges
+
+</div>
+
+---
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mustafa-Swilem&show_icons=true&theme=github_dark&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mustafa-Swilem&layout=compact&theme=github_dark&hide_border=true)
 
-## 🔗 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mustafa-sweilem-760784395/)
+</div>
 
 ---
 
-*Learning, building, and improving every day.*
+<h3 align="center">🔗 Connect With Me</h3>
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafa-sweilem-760784395/)
+
+</div>
+
+<div align="center">
+
+**Thanks for visiting my profile! 👋**
+
+</div>
