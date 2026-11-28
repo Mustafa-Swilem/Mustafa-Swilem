@@ -9,10 +9,10 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  🎓 Computer Science Student<br>
-  💻 Passionate about Full Stack Development<br>
-  🚀 Interested in Software Engineering & System Design<br>
-  🧠 Strong focus on Problem Solving & Algorithms
+  🔭 Studying Computer Science
+  🌐 Exploring Full Stack Development
+  ⚙️ Building an understanding of Software Engineering & System Design
+  🎯 Developing my Problem Solving and Algorithmic Thinking skills
 </p>
 
 ---
