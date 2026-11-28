@@ -9,9 +9,9 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  🔭 Studying Computer Science
-  🌐 Exploring Full Stack Development
-  ⚙️ Building an understanding of Software Engineering & System Design
+  🔭 Studying Computer Science<br>
+  🌐 Exploring Full Stack Development<br>
+  ⚙️ Building an understanding of Software Engineering & System Design<br>
   🎯 Developing my Problem Solving and Algorithmic Thinking skills
 </p>
 
