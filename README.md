@@ -44,20 +44,6 @@
 
 ---
 
-<h2 align="center">🚀 Featured Projects</h2>
-
-<div align="center">
-
-| Project | Description | Tech |
-|:--------|:------------|:-----|
-| [**❌⭕ Tic-Tac-Toe**](https://github.com/Mustafa-Swilem/Tic-Tac-Toe) | Two-player XO game with win/draw detection and winning highlight | `C#` `Windows Forms` `GDI+` |
-| [**📘 C# Advanced Concepts**](https://github.com/Mustafa-Swilem/20-CSharp-Advanced-Concepts) | Events, Delegates, Reflection, Serialization, Cryptography, Multithreading, Async and more | `C#` `.NET` |
-| [**🗄️ T-SQL Level 2**](https://github.com/Mustafa-Swilem/21-Database-Level2-TSQL) | Stored Procedures, Functions, Triggers, Cursors, CTEs and Window Functions | `T-SQL` `SQL Server` |
-
-</div>
-
----
-
 <h2 align="center">📊 GitHub</h2>
 
 <p align="center">
